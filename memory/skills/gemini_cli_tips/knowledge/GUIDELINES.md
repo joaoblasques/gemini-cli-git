@@ -227,6 +227,13 @@ Skip tip generation if:
 9. **Save to output directory** with proper filename
 10. **Quality check** against standards above
 
+### Pull Request Generation
+After the tip is generated and saved, the automated workflow will:
+1. Create a new branch.
+2. Commit the new tip and any changes to the `tip-history.json` file.
+3. Push the branch to the remote repository.
+4. Open a pull request for the changes to be reviewed and merged into the `main` branch.
+
 ## Tips for Success
 
 - Start each tip with a compelling "why this matters"

@@ -1,5 +1,13 @@
 {
-  "tips": [],
+  "tips": [
+    {
+      "date": "2025-11-25",
+      "category": "Basic Commands",
+      "title": "Effortlessly Copy Gemini's Last Output",
+      "file_reference": "memory/skills/gemini_cli_tips/output/2025-11-25-tip.md",
+      "topics": ["copy", "clipboard", "basic commands"]
+    }
+  ],
   "categories": [
     "Basic Commands",
     "Configuration",
@@ -9,5 +17,5 @@
     "Productivity Tips",
     "Integration Patterns"
   ],
-  "last_category_index": 0
+  "last_category_index": 1
 }
