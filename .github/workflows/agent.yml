@@ -317,7 +317,7 @@ jobs:
       - name: 'Run autonomous agent'
         uses: ./.github/actions/run-gemini-cli-cached
         with:
-          gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
+          gemini_api_key: ${{ secrets.GOOGLE_GEMINI_API_KEY }}
           gemini_model: 'gemini-3-pro-preview'
           prompt_file: tmp/prompt.md
           gemini_debug: 'true'
