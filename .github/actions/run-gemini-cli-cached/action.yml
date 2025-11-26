@@ -212,6 +212,10 @@ runs:
         FAILED=false
 
         # Debug: Check what we're working with
+        echo "=== Debug: Environment Variables ==="
+        env | grep GEMINI || echo "No GEMINI env vars found"
+        env | grep GOOGLE || echo "No GOOGLE env vars found"
+        echo "=== End Debug ==="
         echo "=== Debug: Prompt Configuration ==="
         echo "prompt_file input: '${{ inputs.prompt_file }}'"
         echo "prompt input: '${{ inputs.prompt }}'"
